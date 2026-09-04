@@ -1,5 +1,5 @@
-appId: com.electron.app
-productName: frontend
+appId: br.com.mercadovitors.erp
+productName: Mercado Vitor's ERP
 directories:
   buildResources: build
 files:
@@ -12,7 +12,8 @@ files:
 asarUnpack:
   - resources/**
 win:
-  executableName: frontend
+  icon: resources/icon.ico
+  executableName: MercadoVitorsERP
 nsis:
   artifactName: ${name}-${version}-setup.${ext}
   shortcutName: ${productName}

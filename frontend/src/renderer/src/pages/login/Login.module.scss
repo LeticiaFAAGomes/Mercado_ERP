@@ -1,0 +1,13 @@
+.login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .loginContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  background: linear-gradient(180deg, #8c1920 0%, #581418 100%);
+}

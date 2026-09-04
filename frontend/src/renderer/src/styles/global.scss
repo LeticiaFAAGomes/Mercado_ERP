@@ -1,0 +1,12 @@
+.container {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+
+  .mainContent {
+    margin-left: 15vw;
+    padding: 6.5em 2em 2em 2em;
+    overflow-y: auto;
+    height: 100vh;
+  }
+}
