@@ -2,6 +2,11 @@ import AdminTemplate from '../../templates/adminTemplate/AdminTemplate'
 import styles from './Dashboard.module.scss'
 import Cards from '../../components/cards/Cards'
 
+interface cards {
+  titulo: string
+  info: string
+  tipo: 'principal' | 'secundario'
+}
 export default function Dashboard() {
   const cards: cards[] = [
     { titulo: 'Status do Caixa', info: 'Aberto', tipo: 'principal' },
