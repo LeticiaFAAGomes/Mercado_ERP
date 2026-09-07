@@ -1,0 +1,15 @@
+.avisosItem {
+  .avisosItemContainer {
+    display: flex;
+    gap: 1em;
+    padding: 0.5em;
+    border: 1px solid #61151a24;
+    border-radius: 0.3em;
+
+    &:first-child {
+      background-color: rgba(180, 0, 0, 0.26);
+      background-color: rgba(0, 114, 180, 0.26);
+      background-color: rgba(180, 153, 0, 0.26);
+    }
+  }
+}

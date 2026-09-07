@@ -1,6 +1,7 @@
 import AdminTemplate from '../../templates/adminTemplate/AdminTemplate'
 import styles from './Dashboard.module.scss'
 import Cards from '../../components/cards/Cards'
+import Avisos from '../../components/avisos/Avisos'
 
 interface cards {
   titulo: string
@@ -23,6 +24,7 @@ export default function Dashboard() {
             <h1>Área de Trabalho</h1>
           </header>
           <Cards cards={cards} />
+          <Avisos />
         </div>
       </div>
     </AdminTemplate>

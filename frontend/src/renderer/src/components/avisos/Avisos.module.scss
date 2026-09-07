@@ -1,0 +1,37 @@
+.avisos {
+  width: 70%;
+  padding: 1.3em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  background: #fff7f7;
+  box-shadow: 0 1px 80px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #61151a59;
+  border-radius: 0.7em;
+
+  .cabecalhoAvisos {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.5em;
+    border-bottom: solid 1px #61151a59;
+
+    .acoesWrapper {
+      display: flex;
+      gap: 1em;
+
+      a {
+        padding: 0.5em 0.6em;
+        background: #1544c2;
+        color: #fff;
+        border-radius: 0.2em;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .avisosContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+  }
+}
