@@ -1,0 +1,17 @@
+.dashboard {
+  .dashboardContainer {
+    .cabecalhoDashboard {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5em;
+      h3 {
+        color: rgba(0, 0, 0, 0.64);
+      }
+    }
+    .secoesWrapper {
+      margin-top: 1em;
+      display: flex;
+      gap: 1em;
+    }
+  }
+}
