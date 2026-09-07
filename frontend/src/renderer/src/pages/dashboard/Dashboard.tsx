@@ -1,7 +1,14 @@
 import AdminTemplate from '../../templates/adminTemplate/AdminTemplate'
 import styles from './Dashboard.module.scss'
+import Cards from '../../components/cards/Cards'
 
 export default function Dashboard() {
+  const cards: cards[] = [
+    { titulo: 'Status do Caixa', info: 'Aberto', tipo: 'principal' },
+    { titulo: 'Última Venda', info: 'R$ 00.00', tipo: 'secundario' },
+    { titulo: 'Mais Vendido Hoje', info: 'Produto 1', tipo: 'secundario' },
+    { titulo: 'Produtos Vendidos', info: '1', tipo: 'secundario' }
+  ]
   return (
     <AdminTemplate>
       <div className={styles.dashboard}>
@@ -10,6 +17,7 @@ export default function Dashboard() {
             <h3> Olá, Usuário.</h3>
             <h1>Área de Trabalho</h1>
           </header>
+          <Cards cards={cards} />
         </div>
       </div>
     </AdminTemplate>

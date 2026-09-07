@@ -1,0 +1,39 @@
+.card {
+  width: 100%;
+  padding: 1.5em 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  box-shadow: 0 1px 80px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+
+  h3 {
+    color: #fff;
+    font-family: Nexa;
+    font-size: 32px;
+  }
+
+  h5 {
+    font-size: 16px;
+  }
+}
+
+.principal {
+  color: rgba(255, 255, 255, 0.74);
+  background: linear-gradient(180deg, #8b1a20 0%, #581418 100%);
+  h3 {
+    color: #fff7f7;
+  }
+}
+
+.secundario {
+  background: #fff7f7;
+  border: 1px solid #61151a59;
+  h3 {
+    color: #000;
+  }
+
+  h5 {
+    color: #581418;
+  }
+}
