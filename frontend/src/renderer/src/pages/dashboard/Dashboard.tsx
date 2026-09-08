@@ -3,6 +3,7 @@ import styles from './Dashboard.module.scss'
 import Cards from '../../components/cards/Cards'
 import Avisos from '../../components/avisos/Avisos'
 import Calendario from '../../components/calendario/Calendario'
+import Atividades from '../../components/atividades/Atividades'
 
 interface cards {
   titulo: string
@@ -21,7 +22,7 @@ export default function Dashboard() {
       <div className={styles.dashboard}>
         <div className={styles.dashboardContainer}>
           <header className={styles.cabecalhoDashboard}>
-            <h3> Olá, Usuário.</h3>
+            <h3> Bem vindo, Usuário.</h3>
             <h1>Área de Trabalho</h1>
           </header>
           <Cards cards={cards} />
@@ -29,6 +30,7 @@ export default function Dashboard() {
             <Avisos />
             <Calendario />
           </div>
+          <Atividades />
         </div>
       </div>
     </AdminTemplate>
