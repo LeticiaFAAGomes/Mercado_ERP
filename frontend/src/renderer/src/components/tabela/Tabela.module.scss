@@ -1,0 +1,19 @@
+.tabela {
+  width: 100%;
+  margin-top: 0.6em;
+  border: none;
+  border-collapse: collapse;
+  thead {
+    background: rgba(186, 141, 144, 0.25);
+    th {
+      padding: 0.5em 0.5em;
+      text-align: left;
+    }
+  }
+  tbody {
+    td {
+      padding: 0.5em;
+      border-bottom: 1px solid rgba(137, 25, 31, 0.23);
+    }
+  }
+}
