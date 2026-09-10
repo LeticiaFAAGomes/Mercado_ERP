@@ -1,0 +1,47 @@
+.caixa {
+  margin-top: 1em;
+  padding: 1.3em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  background: #fff7f7;
+  box-shadow: 0 1px 80px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #61151a59;
+  border-radius: 0.7em;
+  header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.5em;
+    border-bottom: solid 1px #61151a59;
+
+    .acoes {
+      display: flex;
+      gap: 1em;
+      a,
+      button {
+        padding: 0.5em 0.8em;
+        color: #fff7f7;
+        background: #af000b;
+        border: none;
+        border-radius: 0.4em;
+        text-decoration: none;
+        cursor: pointer;
+        &:first-child {
+          background-color: #1544c2;
+        }
+      }
+    }
+  }
+  .container {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2em;
+    .msgCaixaFechado {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5em;
+    }
+  }
+}
