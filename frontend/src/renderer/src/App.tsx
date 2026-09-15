@@ -2,6 +2,7 @@ import { Routes, Route } from 'react-router-dom'
 import Login from './pages/login/Login'
 import Dashboard from './pages/dashboard/Dashboard'
 import Vendas from './pages/vendas/Vendas'
+import Pdv from './pages/pdv/PdvPage'
 
 function App(): React.JSX.Element {
   return (
@@ -10,6 +11,7 @@ function App(): React.JSX.Element {
         <Route path="/" element={<Login />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/vendas" element={<Vendas />} />
+        <Route path="/pdv" element={<Pdv />} />
       </Routes>
     </>
   )

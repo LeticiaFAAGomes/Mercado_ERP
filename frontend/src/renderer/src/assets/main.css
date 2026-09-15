@@ -1,10 +1,39 @@
 @import './base.css';
 
+@font-face {
+  font-family: 'Nexa';
+  src: url('./assets/fonts/NexaText-Trial-Regular.otf');
+}
+
+@font-face {
+  font-family: 'Nexa';
+  src: url('./assets/fonts/Nexa-ExtraLight.ttf');
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: 'Nexa';
+  src: url('./assets/fonts/Nexa-Book.ttf');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Nexa';
+  src: url('./assets/fonts/Nexa-Heavy.ttf');
+  font-weight: 700;
+}
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   color: #000;
+  font-family: 'Nexa', sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  background: #fff2f2;
 }
 
 .text {
