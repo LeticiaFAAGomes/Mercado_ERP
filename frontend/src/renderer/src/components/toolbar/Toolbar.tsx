@@ -1,58 +1,58 @@
-import Btn from "../../btn/Btn";
-import BarraPesquisa from "../barraPesquisa/BarraPesquisa";
-import Select from "../select/Select";
-import styles from "./Toolbar.module.scss";
+import Btn from '../btn/Btn'
+import BarraPesquisa from '../barraPesquisa/BarraPesquisa'
+import Select from '../select/Select'
+import styles from './Toolbar.module.scss'
 
 interface BuscaInfo {
-  placeholder: string;
+  placeholder: string
 }
 
 interface SelectInfo {
-  label: string;
-  valores: string[];
+  label: string
+  valores: string[]
 }
 
 interface BotaoInfo {
-  info: string;
-  classe: "azul" | "verde" | "vermelho";
-  onClick?: () => void;
+  info: string
+  classe: 'azul' | 'verde' | 'vermelho'
+  onClick?: () => void
 }
 
 interface ToolbarProps {
-  busca?: BuscaInfo;
-  selects?: SelectInfo[];
-  botoes?: BotaoInfo[];
+  busca?: BuscaInfo
+  selects?: SelectInfo[]
+  botoes?: BotaoInfo[]
 }
 
 export default function Toolbar({ busca, selects = [], botoes = [] }: ToolbarProps) {
   const inputInfo = {
-    placeholder: "Pesquisar Produto",
-  };
+    placeholder: 'Pesquisar Produto'
+  }
 
   const selectCategoria = {
-    label: "Categoria",
-    valores: ["A", "B", "C"],
-  };
+    label: 'Categoria',
+    valores: ['A', 'B', 'C']
+  }
 
   const selectMarca = {
-    label: "Marca",
-    valores: ["A", "B", "C"],
-  };
+    label: 'Marca',
+    valores: ['A', 'B', 'C']
+  }
 
   const btnCadastrar = {
-    info: "Cadastrar",
-    classe: "azul",
-  };
+    info: 'Cadastrar',
+    classe: 'azul'
+  }
 
   const btnAtualizar = {
-    info: "Atualizar",
-    classe: "verde",
-  };
+    info: 'Atualizar',
+    classe: 'verde'
+  }
 
   const btnPerda = {
-    info: "Registrar Perda",
-    classe: "vermelho",
-  };
+    info: 'Registrar Perda',
+    classe: 'vermelho'
+  }
 
   return (
     <section className={styles.toolbar}>
@@ -66,5 +66,5 @@ export default function Toolbar({ busca, selects = [], botoes = [] }: ToolbarPro
         ))}
       </div>
     </section>
-  );
+  )
 }
