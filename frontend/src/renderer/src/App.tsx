@@ -4,6 +4,7 @@ import Dashboard from './pages/dashboard/Dashboard'
 import Vendas from './pages/vendas/Vendas'
 import Pdv from './pages/pdv/PdvPage'
 import Estoque from './pages/estoque/Estoque'
+import Clientes from './pages/clientes/Clientes'
 
 function App(): React.JSX.Element {
   return (
@@ -14,6 +15,7 @@ function App(): React.JSX.Element {
         <Route path="/vendas" element={<Vendas />} />
         <Route path="/pdv" element={<Pdv />} />
         <Route path="/estoque" element={<Estoque />} />
+        <Route path="/clientes" element={<Clientes />} />
       </Routes>
     </>
   )
