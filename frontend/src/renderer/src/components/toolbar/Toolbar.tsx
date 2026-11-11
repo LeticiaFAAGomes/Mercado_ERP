@@ -1,11 +1,5 @@
 import Btn from '../btn/Btn'
-import BarraPesquisa from '../barraPesquisa/BarraPesquisa'
-import Select from '../select/Select'
 import styles from './Toolbar.module.scss'
-
-interface BuscaInfo {
-  placeholder: string
-}
 
 interface SelectInfo {
   label: string
@@ -14,57 +8,64 @@ interface SelectInfo {
 
 interface BotaoInfo {
   info: string
-  classe: 'azul' | 'verde' | 'vermelho'
+  classe: string
   onClick?: () => void
 }
 
 interface ToolbarProps {
-  busca?: BuscaInfo
+  busca?: {
+    placeholder: string
+    valor?: string
+    onChange?: (valor: string) => void
+  }
   selects?: SelectInfo[]
   botoes?: BotaoInfo[]
+  valoresFiltros?: Record<string, string>
+  onFiltroChange?: (label: string, valor: string) => void
 }
 
-export default function Toolbar({ busca, selects = [], botoes = [] }: ToolbarProps) {
-  const inputInfo = {
-    placeholder: 'Pesquisar Produto'
-  }
-
-  const selectCategoria = {
-    label: 'Categoria',
-    valores: ['A', 'B', 'C']
-  }
-
-  const selectMarca = {
-    label: 'Marca',
-    valores: ['A', 'B', 'C']
-  }
-
-  const btnCadastrar = {
-    info: 'Cadastrar',
-    classe: 'azul'
-  }
-
-  const btnAtualizar = {
-    info: 'Atualizar',
-    classe: 'verde'
-  }
-
-  const btnPerda = {
-    info: 'Registrar Perda',
-    classe: 'vermelho'
-  }
-
+export default function Toolbar({
+  busca,
+  selects = [],
+  botoes = [],
+  valoresFiltros = {},
+  onFiltroChange
+}: ToolbarProps) {
   return (
-    <section className={styles.toolbar}>
-      <div className={styles.toolbarBuscar}>
-        {busca && <BarraPesquisa inputInfo={busca} />}
+    <div className={styles.toolbar}>
+      <div className={styles.filtros}>
+        {busca && (
+          <input
+            type="search"
+            placeholder={busca.placeholder}
+            value={busca.valor}
+            onChange={(e) => busca.onChange?.(e.target.value)}
+            className={styles.busca}
+          />
+        )}
+
         {selects.map((select) => (
-          <Select key={select.label} selectInfos={select} />
-        ))}
-        {botoes.map((btn) => (
-          <Btn key={btn.info} btnInfo={btn} />
+          <select
+            key={select.label}
+            value={valoresFiltros[select.label] ?? ''}
+            onChange={(e) => onFiltroChange?.(select.label, e.target.value)}
+          >
+            <option value="">{select.label}</option>
+
+            {select.valores.map((valor) => (
+              <option key={valor} value={valor}>
+                {valor}
+              </option>
+            ))}
+          </select>
         ))}
       </div>
-    </section>
+
+      <div className={styles.botoes}>
+        {botoes.map((botao) => (
+          <Btn key={botao.info} btnInfo={botao} onClick={botao.onClick} />
+        ))}
+      </div>
+    </div>
   )
 }

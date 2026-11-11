@@ -7,6 +7,7 @@ import Estoque from './pages/estoque/Estoque'
 import Clientes from './pages/clientes/Clientes'
 import Fornecedores from './pages/fornecedores/Fornecedores'
 import Financas from './pages/financas/Financas'
+import Historico from './pages/historico/Historico'
 
 function App(): React.JSX.Element {
   return (
@@ -20,6 +21,7 @@ function App(): React.JSX.Element {
         <Route path="/clientes" element={<Clientes />} />
         <Route path="/fornecedores" element={<Fornecedores />} />
         <Route path="/financas" element={<Financas />} />
+        <Route path="/historico" element={<Historico />} />
       </Routes>
     </>
   )

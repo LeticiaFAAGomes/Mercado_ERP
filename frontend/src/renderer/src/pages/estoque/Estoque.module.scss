@@ -1,17 +1,53 @@
 .estoque {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+
+  .estoqueHeader {
+    h1 {
+      margin: 0;
+    }
+
+    p {
+      margin: 0.4rem 0 0;
+      color: #777;
+    }
+  }
+
   .estoqueContainer {
-    margin-top: 1em;
-    padding: 1.3em;
+    padding: 1.3rem;
     display: flex;
     flex-direction: column;
-    gap: 0.5em;
+    gap: 1rem;
     background: #fff7f7;
-    box-shadow: 0 1px 80px 8px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 30px rgba(0, 0, 0, 0.08);
     border: 1px solid #61151a59;
-    border-radius: 0.7em;
-    h2 {
-      padding-bottom: 0.5em;
-      border-bottom: solid 1px #61151a59;
+    border-radius: 0.7rem;
+    overflow-x: auto;
+
+    .tabelaHeader {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 0.8rem;
+      border-bottom: 1px solid #61151a59;
+
+      h2 {
+        margin: 0;
+        font-size: 1.2rem;
+      }
+
+      span {
+        color: #777;
+        font-size: 0.9rem;
+      }
+    }
+
+    .semEstoque {
+      padding: 3rem 1rem;
+      text-align: center;
+      color: #777;
     }
   }
 }

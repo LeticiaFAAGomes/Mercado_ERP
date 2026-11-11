@@ -1,7 +1,50 @@
 .toolbar {
-  margin-top: 1em;
-  .toolbarBuscar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+
+  .filtros {
     display: flex;
-    gap: 0.3em;
+    align-items: center;
+    gap: 0.7rem;
+    flex: 1;
+    flex-wrap: wrap;
+
+    input,
+    select {
+      padding: 0.85rem;
+      border: 1px solid #ccc;
+      border-radius: 0.4rem;
+      background: #fff;
+      font: inherit;
+    }
+
+    .busca {
+      flex: 1;
+      min-width: 200px;
+    }
+  }
+
+  .botoes {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 768px) {
+  .toolbar {
+    align-items: stretch;
+
+    .filtros,
+    .botoes {
+      width: 100%;
+    }
+
+    .botoes > * {
+      flex: 1;
+    }
   }
 }
